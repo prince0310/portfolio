@@ -1,0 +1,13 @@
+venv/
+.env
+
+vectorstore/
+
+__pycache__/
+*.pyc
+
+.streamlit/
+
+.DS_Store
+
+.vscode/
